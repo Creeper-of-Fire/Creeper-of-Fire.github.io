@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticket Bot Privacy Policy · Creeper-of-Fire</title>
+<meta name="description" content="What the ticket and complaint bot collects, who can see a ticket, how long records are kept, and how to exercise your rights.">
+<link rel="canonical" href="https://creeper-of-fire.github.io/privacy/odysseia-ticket-bot/">
+<link rel="alternate" hreflang="en" href="https://creeper-of-fire.github.io/privacy/odysseia-ticket-bot/">
+<link rel="alternate" hreflang="zh-Hans" href="https://creeper-of-fire.github.io/zh/privacy/odysseia-ticket-bot/">
+<link rel="alternate" hreflang="x-default" href="https://creeper-of-fire.github.io/privacy/odysseia-ticket-bot/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23b5652f'/><text x='16' y='23' font-size='17' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>CO</text></svg>">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="site-title" href="../../index.html"><span class="mark">CO</span>Creeper-of-Fire Public Docs</a>
+    <nav class="site-nav">
+      <a href="../../index.html">Home</a>
+      <a href="../index.html">Privacy</a>
+      <a href="../rolebot/index.html">RoleBot</a>
+      <a href="index.html" aria-current="page">Ticket Bot</a>
+      <span class="lang-switch" role="group" aria-label="Language">
+        <a class="lang-switch__btn" href="index.html" aria-current="true">EN</a>
+        <a class="lang-switch__btn" href="../../zh/privacy/odysseia-ticket-bot/index.html">中文</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <div class="doc-head">
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>Ticket Bot Privacy Policy</h1>
+    <div class="doc-meta">
+      <span>Last updated: <time datetime="2026-11-12">2026-11-12</time></span>
+      <span>Applies to: all OdysseiaTicketBot features in the Discord servers where it is installed</span>
+    </div>
+  </div>
+
+  <div class="notice">
+    <p>This bot handles complaints and tickets. That means it records information about <strong>other people</strong> as well as about you — the user you name in a complaint. What follows covers both.</p>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <div class="toc-title">Contents</div>
+    <ol>
+      <li><a href="#scope">1. Scope</a></li>
+      <li><a href="#collect">2. What we collect</a></li>
+      <li><a href="#visibility">3. Who can see what</a></li>
+      <li><a href="#use">4. How we use it</a></li>
+      <li><a href="#store">5. Storage and retention</a></li>
+      <li><a href="#share">6. Sharing and third parties</a></li>
+      <li><a href="#rights">7. Your rights</a></li>
+      <li><a href="#children">8. Children's privacy</a></li>
+      <li><a href="#changes">9. Changes to this policy</a></li>
+      <li><a href="#contact">10. Contact</a></li>
+    </ol>
+  </nav>
+
+  <div class="doc-body">
+    <h2 id="scope">1. Scope</h2>
+    <p>This policy describes what <strong>OdysseiaTicketBot</strong> records when it handles a complaint, and what it records for the wish system and the bottle feature. The principles shared with our other bots are in the <a href="../index.html">Privacy Overview</a>.</p>
+    <p>OdysseiaTicketBot's source code is public — <a href="https://github.com/Creeper-of-Fire/OdysseiaTicketBot">github.com/Creeper-of-Fire/OdysseiaTicketBot</a>. Everything described below, including what a ticket stores and who can see it, can be read directly in that code.</p>
+
+    <h2 id="collect">2. What we collect</h2>
+
+    <h3>2.1 Discord identifiers</h3>
+    <p>As a Discord client, the bot receives the account data attached to every command and interaction: your user ID, the server ID, your roles, and the IDs of the channels and messages involved.</p>
+
+    <h3>2.2 Complaint form contents</h3>
+    <p>When you file a complaint, the bot records what you write in the form:</p>
+    <ul>
+      <li>the name or user ID of the person you are complaining about, exactly as you type it — the bot does not look it up or verify it;</li>
+      <li>your description of what happened;</li>
+      <li>links you provide as evidence — links only; there is no attachment upload, so no file is copied or stored;</li>
+      <li>the complaint type you chose, the interface language you used, and the ticket number.</li>
+    </ul>
+    <p>Until you press the confirmation button, the form exists only in memory. If you cancel or the form times out, it is discarded and never written down.</p>
+
+    <h3>2.3 Ticket channel content</h3>
+    <p>Each complaint gets its own private channel. The bot writes a header message containing the form fields, and the ticket management panel. Everything you post in that channel afterwards — replies, follow-up answers, images you upload — becomes part of the ticket's history.</p>
+
+    <h3>2.4 Wish system</h3>
+    <p>A wish records its author, title, content, category, the members who supported it, the discussion thread it was posted in, and — if someone claims the wish — who claimed it and when. Wishes are shown publicly with your name attached; there is no anonymous posting.</p>
+
+    <h3>2.5 Bottle feature</h3>
+    <p>A bottle records its author, the member who fished it out, its title, its content and the timestamps of each stage. Bottles are shown with the author's name; there is no anonymous posting.</p>
+
+    <h3>2.6 What we do not collect</h3>
+    <p>We do not collect or store:</p>
+    <ul>
+      <li>messages posted outside a ticket channel — the bot does not scan other channels, and does not read your existing direct messages;</li>
+      <li>your email address, real name, phone number, IP address, or location;</li>
+      <li>your Discord password or login credentials — the bot only ever holds its own bot token;</li>
+      <li>the contents of any file you upload into a ticket — the upload is stored by Discord as part of the channel, and the bot keeps no separate copy.</li>
+    </ul>
+    <p>No part of this data is used for advertising, profiling, or behavioural analysis, and none of it is sold.</p>
+
+    <h2 id="visibility">3. Who can see what</h2>
+
+    <h3>3.1 Complaints</h3>
+    <p>A complaint is created in a private channel that excludes <code>@everyone</code>. Its contents are visible to:</p>
+    <ul>
+      <li><strong>you</strong>, the person who filed it;</li>
+      <li><strong>the handling team</strong> for that complaint type — different types are routed to different teams, and the confirmation screen shows you which team will see it before you submit;</li>
+      <li><strong>the bot</strong>;</li>
+      <li><strong>an administrator</strong> who explicitly adds someone to the ticket, for example to bring in a second opinion.</li>
+    </ul>
+    <p>Please read the <strong>Visible team</strong> line on the confirmation screen before submitting: choosing the wrong complaint type shows your report to a different team than the one you had in mind. This is also why we ask you not to include sensitive material such as private chat screenshots or anything that would identify someone beyond what the report needs.</p>
+
+    <h3>3.2 Archived tickets</h3>
+    <p>When a ticket is closed, an administrator can archive it. The archive is a single file holding the ticket's complete message history, the avatars of everyone who took part in it, and any images posted in the ticket. Archiving is described to you before you open a complaint, so that you know a record of the ticket can outlive the channel.</p>
+
+    <h3>3.3 Wishes and bottles</h3>
+    <p>Wishes and bottles are public in their own channels, with the author's name displayed. This is why we ask you not to put anything sensitive in them.</p>
+
+    <h2 id="use">4. How we use it</h2>
+    <p>The records above exist to run the features:</p>
+    <ul>
+      <li><strong>complaints</strong> — to create the private ticket, route it to the right team, notify that team, and let you and them discuss the case;</li>
+      <li><strong>wishes</strong> — to publish the wish, count its supporters, and track whether it has been claimed;</li>
+      <li><strong>bottles</strong> — to publish a bottle and let another member fish it out.</li>
+    </ul>
+    <p>Complaint content is not used for any purpose beyond handling the complaint.</p>
+
+    <h2 id="store">5. Storage and retention</h2>
+    <p>The data is held on the maintainer's own server, in files whose access is limited to the maintainer and that server's administrator team. Regular backups are taken so that an accidental change can be undone.</p>
+    <ul>
+      <li><strong>Complaint records are kept until they are deleted.</strong> There is no automatic expiry: a record stays as long as the ticket exists and afterwards, unless it is deleted on request or the channel itself is deleted by an administrator.</li>
+      <li><strong>Archived tickets are kept indefinitely.</strong></li>
+      <li><strong>Wishes and bottles are kept.</strong> A bottle that expires moves to a separate pool rather than being deleted.</li>
+    </ul>
+
+    <h2 id="share">6. Sharing and third parties</h2>
+    <ul>
+      <li><strong>Discord</strong> is the platform the bot runs on, and processes the data as part of providing that service. Server administrators can already see what happens in their own server, including the tickets they have permission to view.</li>
+      <li><strong>We do not sell your data</strong>, and we do not pass it to third parties for advertising or analytics. There is no third-party analytics or tracking SDK in the bot.</li>
+      <li><strong>One operational notification channel.</strong> The bot can forward a technical request to the maintainer's own QQ account through Tencent's QQ Open Platform. Only administrators can trigger it, and it exists so that a request from an administrator reaches the maintainer — it is not used to transfer user data to anyone else.</li>
+    </ul>
+
+    <h2 id="rights">7. Your rights</h2>
+    <p>You can contact the maintainer via Discord direct message at any time to ask what is recorded about you, to request a correction, or to ask for records to be deleted. Requests are handled manually by the maintainer.</p>
+    <p>If a complaint concerns you, information about you submitted by someone else may be held by the handling team. You can ask the maintainer what is recorded and ask for it to be corrected or removed.</p>
+    <p>Two things worth knowing before you ask:</p>
+    <ul>
+      <li>removing a record clears the corresponding feature data and cannot be undone;</li>
+      <li>an archived ticket includes the full history of the channel. Deleting it removes that archive along with the ticket.</li>
+    </ul>
+
+    <h2 id="children">8. Children's privacy</h2>
+    <p>OdysseiaTicketBot is not directed at children under 13, or under the minimum age that applies in your jurisdiction. Discord's own age requirements apply to every user of the platform. We do not knowingly collect personal information from children.</p>
+
+    <h2 id="changes">9. Changes to this policy</h2>
+    <p>Material changes are announced in the server's announcement channel and through the bot's help center, and the date at the top of this page shows the current revision.</p>
+
+    <h2 id="contact">10. Contact</h2>
+    <p>To contact the maintainer, open an issue on this bot's repository: <a href="https://github.com/Creeper-of-Fire/OdysseiaTicketBot/issues">github.com/Creeper-of-Fire/OdysseiaTicketBot/issues</a>.</p>
+    <p>Please include the details that let us find the records you are asking about — for a complaint, the ticket number; for anything else, your Discord user ID and the server.</p>
+    <p>You can also reach the maintainer through Discord, either by direct messaging the bot or by contacting a server administrator, who can forward the request.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 Creeper-of-Fire</span>
+  <span class="sep">·</span>
+  <span>Last updated: <time datetime="2026-11-12">2026-11-12</time></span>
+  <span class="sep">·</span>
+  <a href="../index.html">Privacy Overview</a>
+</footer>
+
+</body>
+</html>

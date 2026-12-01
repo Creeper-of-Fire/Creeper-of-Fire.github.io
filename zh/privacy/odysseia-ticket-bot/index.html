@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工单 Bot 隐私政策 · Creeper-of-Fire</title>
+<meta name="description" content="工单与投诉受理中收集什么、谁能看到工单、记录保留多久，以及如何行使你的权利。">
+<link rel="canonical" href="https://creeper-of-fire.github.io/zh/privacy/odysseia-ticket-bot/">
+<link rel="alternate" hreflang="en" href="https://creeper-of-fire.github.io/privacy/odysseia-ticket-bot/">
+<link rel="alternate" hreflang="zh-Hans" href="https://creeper-of-fire.github.io/zh/privacy/odysseia-ticket-bot/">
+<link rel="alternate" hreflang="x-default" href="https://creeper-of-fire.github.io/privacy/odysseia-ticket-bot/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23b5652f'/><text x='16' y='23' font-size='17' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>CO</text></svg>">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="site-title" href="../../../index.html"><span class="mark">CO</span>Creeper-of-Fire 公开文档</a>
+    <nav class="site-nav">
+      <a href="../../../index.html">首页</a>
+      <a href="../../privacy/index.html">隐私政策</a>
+      <a href="../../privacy/rolebot/index.html">RoleBot</a>
+      <a href="index.html" aria-current="page">工单 Bot</a>
+      <span class="lang-switch" role="group" aria-label="语言">
+        <a class="lang-switch__btn" href="../../../privacy/odysseia-ticket-bot/index.html">EN</a>
+        <a class="lang-switch__btn" href="index.html" aria-current="true">中文</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <div class="doc-head">
+    <span class="eyebrow">隐私政策</span>
+    <h1>工单 Bot 隐私政策</h1>
+    <div class="doc-meta">
+      <span>最后更新：<time datetime="2026-11-12">2026-11-12</time></span>
+      <span>适用于：OdysseiaTicketBot 在其所在 Discord 服务器内的全部功能</span>
+    </div>
+  </div>
+
+  <div class="notice">
+    <p>这个 Bot 处理投诉与工单，因此它记录的信息<strong>除了关于你的，也包括关于他人的</strong>——你在投诉中指名的那个用户。下面的内容同时涵盖这两方面。</p>
+  </div>
+
+  <nav class="toc" aria-label="目录">
+    <div class="toc-title">目录</div>
+    <ol>
+      <li><a href="#scope">一、适用范围</a></li>
+      <li><a href="#collect">二、我们收集的信息</a></li>
+      <li><a href="#visibility">三、谁能看到什么</a></li>
+      <li><a href="#use">四、信息的使用</a></li>
+      <li><a href="#store">五、存储与保留</a></li>
+      <li><a href="#share">六、共享与第三方</a></li>
+      <li><a href="#rights">七、你的权利</a></li>
+      <li><a href="#children">八、儿童隐私</a></li>
+      <li><a href="#changes">九、政策变更</a></li>
+      <li><a href="#contact">十、联系我们</a></li>
+    </ol>
+  </nav>
+
+  <div class="doc-body">
+    <h2 id="scope">一、适用范围</h2>
+    <p>本政策说明 <strong>OdysseiaTicketBot</strong> 在受理投诉时会记录什么，以及许愿墙与漂流瓶功能会记录什么。我们与其他 Bot 共有的原则见<a href="../../privacy/index.html">隐私政策总览</a>。</p>
+    <p>OdysseiaTicketBot 的源代码是公开的——<a href="https://github.com/Creeper-of-Fire/OdysseiaTicketBot">github.com/Creeper-of-Fire/OdysseiaTicketBot</a>。下文所述的一切，包括工单存了什么、谁能看到，都可以直接在那份代码里读到。</p>
+
+    <h2 id="collect">二、我们收集的信息</h2>
+
+    <h3>2.1 Discord 账号标识</h3>
+    <p>作为一个 Discord 客户端，Bot 在每次命令与交互中都会收到关联的账号数据：你的用户 ID、服务器 ID、你的角色，以及涉及的频道与消息 ID。</p>
+
+    <h3>2.2 投诉表单内容</h3>
+    <p>你提交投诉时，Bot 会记录你在表单里填写的内容：</p>
+    <ul>
+      <li>你所投诉对象的用户名或用户 ID，<strong>完全按你输入的样子保存</strong>——Bot 不会去查询或校验它；</li>
+      <li>你对事件的描述；</li>
+      <li>你提供的证据链接——<strong>只有链接</strong>；本 Bot 不支持上传附件，因此不会有任何文件被复制或存储；</li>
+      <li>你选择的投诉类型、你使用的界面语言，以及工单编号。</li>
+    </ul>
+    <p>在你按下确认按钮之前，表单只存在于内存中。如果取消或表单超时，它会被丢弃，绝不会落盘。</p>
+
+    <h3>2.3 工单频道内容</h3>
+    <p>每一条投诉都会获得一个专属私密频道。Bot 会在其中写入一条包含表单字段的头部消息，以及工单管理面板。此后你在该频道里发出的一切——回复、补充说明、上传的图片——都成为这份工单历史的一部分。</p>
+
+    <h3>2.4 许愿墙</h3>
+    <p>一条愿望会记录它的作者、标题、正文、分类、支持它的成员、所在的讨论帖，以及——如果有人认领了该愿望——认领者与认领时间。许愿在频道中<b>公开显示并附带你的名字</b>，不支持匿名投稿。</p>
+
+    <h3>2.5 漂流瓶</h3>
+    <p>一个漂流瓶会记录作者、打捞到它的人、标题、正文，以及各阶段的时间戳。漂流瓶<b>公开显示作者名字</b>，不支持匿名投稿。</p>
+
+    <h3>2.6 我们不收集的信息</h3>
+    <p>我们不收集、也不存储：</p>
+    <ul>
+      <li>工单频道之外的消息——Bot 不扫描其他频道，也不读取你已有的私信；</li>
+      <li>你的邮箱、真实姓名、电话号码、IP 地址或位置信息；</li>
+      <li>你的 Discord 密码或登录凭证——Bot 只持有自己的 bot token；</li>
+      <li>你上传到工单里的文件内容——该上传由 Discord 作为频道的一部分保存，Bot 不额外留存副本。</li>
+    </ul>
+    <p>这些数据不会用于广告、画像或行为分析，也不会被出售。</p>
+
+    <h2 id="visibility">三、谁能看到什么</h2>
+
+    <h3>3.1 投诉</h3>
+    <p>投诉在一个排除了 <code>@everyone</code> 的私密频道中创建，其内容对以下对象可见：</p>
+    <ul>
+      <li><strong>你</strong>——提交投诉的人；</li>
+      <li><strong>该投诉类型的处理组</strong>——不同类型会分派给不同团队，确认页会在你提交之前显示哪一个团队会看到它；</li>
+      <li><strong>Bot</strong>；</li>
+      <li><strong>管理员</strong>——被明确加入该工单的人，例如为了引入第二意见。</li>
+    </ul>
+    <p>提交前请先确认页面上的<strong>「可见团队」</strong>一行：选错投诉类型，会把你的举报展示给另一个与你预期不同的团队。这也是我们请你不要提交敏感材料（如私信截图，或超出举报必要范围的身份信息）的原因。</p>
+
+    <h3>3.2 工单归档</h3>
+    <p>工单关闭后，管理员可以归档。归档是一个文件，内含该工单的完整消息历史、所有参与者的头像，以及工单内发布过的图片。归档这件事会在你提交投诉之前就告知你——你需要知道，工单的记录可能比频道本身活得更久。</p>
+
+    <h3>3.3 许愿与漂流瓶</h3>
+    <p>许愿与漂流瓶在各自的频道中公开显示，并标注作者名字。这也是我们请你不要在其中写入敏感内容的原因。</p>
+
+    <h2 id="use">四、信息的使用</h2>
+    <p>上述记录只用于让功能运转：</p>
+    <ul>
+      <li><strong>投诉</strong>——创建私密工单、将其分派给正确的团队、通知该团队，并让你与处理方就该问题沟通；</li>
+      <li><strong>许愿</strong>——发布愿望、统计支持者，并记录是否已被认领；</li>
+      <li><strong>漂流瓶</strong>——发布漂流瓶，让另一位成员将其打捞。</li>
+    </ul>
+    <p>投诉内容不会用于处理该投诉之外的任何用途。</p>
+
+    <h2 id="store">五、存储与保留</h2>
+    <p>数据保存在维护者自己的服务器上，以文件形式存放，访问权限限于维护者与该服务器的管理组。我们会定期备份，以便在发生误操作时能够回退。</p>
+    <ul>
+      <li><strong>投诉记录保留至被删除为止。</strong> 没有自动过期：只要工单存在，其后也会继续保留，除非应你的要求删除，或管理员删除了该频道本身。</li>
+      <li><strong>已归档的工单无限期保留。</strong></li>
+      <li><strong>许愿与漂流瓶会保留。</strong> 过期的漂流瓶是被移入另一个池子，而不是被删除。</li>
+    </ul>
+
+    <h2 id="share">六、共享与第三方</h2>
+    <ul>
+      <li><strong>Discord</strong> 是 Bot 运行所在的平台，数据的处理是它提供该服务的一部分。服务器管理员本来就能看到自己服务器里发生的事，包括他们有权查看的工单。</li>
+      <li><strong>我们不出售你的数据</strong>，也不会把数据交给第三方用于广告或分析。Bot 中没有任何第三方分析或追踪 SDK。</li>
+      <li><strong>一条运维通知通道。</strong> Bot 可以通过腾讯 QQ 开放平台，把技术请求转达到维护者本人的 QQ。仅管理员可以触发，它的存在是为了让管理员的请求能到达维护者，而不是把用户数据转移给任何其他人。</li>
+    </ul>
+
+    <h2 id="rights">七、你的权利</h2>
+    <p>你可以随时通过 Discord 私信联系维护者，询问我们记录了关于你的什么信息、要求更正，或要求删除相关记录。请求由维护者人工处理。</p>
+    <p>如果某条投诉涉及你，处理组可能持有由他人提交的关于你的信息。你也可以向维护者询问记录了什么，并要求更正或删除。</p>
+    <p>提出请求前，有两点值得先知道：</p>
+    <ul>
+      <li>删除记录会清空对应的功能数据，且无法恢复；</li>
+      <li>归档的工单包含该频道的完整历史。删除它会连同归档一起移除该工单。</li>
+    </ul>
+
+    <h2 id="children">八、儿童隐私</h2>
+    <p>OdysseiaTicketBot 不面向未满 13 周岁（或所在司法辖区对应最低年龄）的儿童。Discord 平台自身的年龄要求适用于每一位用户。我们不会在明知的情况下收集儿童的个人信息。</p>
+
+    <h2 id="changes">九、政策变更</h2>
+    <p>重大变更会在服务器的公告频道与 Bot 帮助中心中通告，本页顶部的日期即为当前版本。</p>
+
+    <h2 id="contact">十、联系我们</h2>
+    <p>你可以在本 Bot 的 GitHub 仓库提交 Issue 联系维护者：<a href="https://github.com/Creeper-of-Fire/OdysseiaTicketBot/issues">github.com/Creeper-of-Fire/OdysseiaTicketBot/issues</a>。</p>
+    <p>请一并提供便于我们定位记录的信息——如果是投诉，请提供工单编号；其他情况请提供你的 Discord 用户 ID 与所在服务器。</p>
+    <p>你也可以通过 Discord 联系维护者——给 Bot 发送私信，或联系服务器管理员代为转达。</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 Creeper-of-Fire</span>
+  <span class="sep">·</span>
+  <span>本页最后更新：<time datetime="2026-11-12">2026-11-12</time></span>
+  <span class="sep">·</span>
+  <a href="../../privacy/index.html">隐私政策总览</a>
+</footer>
+
+</body>
+</html>

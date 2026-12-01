@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoleBot 隐私政策 · Creeper-of-Fire</title>
+<meta name="description" content="RoleBot 收集什么、如何使用、保留多久、哪些内容公开可见，以及如何行使你的权利。">
+<link rel="canonical" href="https://creeper-of-fire.github.io/zh/privacy/rolebot/">
+<link rel="alternate" hreflang="en" href="https://creeper-of-fire.github.io/privacy/rolebot/">
+<link rel="alternate" hreflang="zh-Hans" href="https://creeper-of-fire.github.io/zh/privacy/rolebot/">
+<link rel="alternate" hreflang="x-default" href="https://creeper-of-fire.github.io/privacy/rolebot/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23b5652f'/><text x='16' y='23' font-size='17' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>CO</text></svg>">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="site-title" href="../../../index.html"><span class="mark">CO</span>Creeper-of-Fire 公开文档</a>
+    <nav class="site-nav">
+      <a href="../../../index.html">首页</a>
+      <a href="../../privacy/index.html">隐私政策</a>
+      <a href="index.html" aria-current="page">RoleBot</a>
+      <a href="../../privacy/odysseia-ticket-bot/index.html">工单 Bot</a>
+      <span class="lang-switch" role="group" aria-label="语言">
+        <a class="lang-switch__btn" href="../../../privacy/rolebot/index.html">EN</a>
+        <a class="lang-switch__btn" href="index.html" aria-current="true">中文</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <div class="doc-head">
+    <span class="eyebrow">隐私政策</span>
+    <h1>RoleBot 隐私政策</h1>
+    <div class="doc-meta">
+      <span>最后更新：<time datetime="2026-11-12">2026-11-12</time></span>
+      <span>适用于：RoleBot 在其所在 Discord 服务器内的全部功能</span>
+    </div>
+  </div>
+
+  <nav class="toc" aria-label="目录">
+    <div class="toc-title">目录</div>
+    <ol>
+      <li><a href="#scope">一、适用范围</a></li>
+      <li><a href="#collect">二、我们收集的信息</a></li>
+      <li><a href="#use">三、信息的使用</a></li>
+      <li><a href="#store">四、存储与保留</a></li>
+      <li><a href="#public">五、公开可见的内容</a></li>
+      <li><a href="#share">六、共享与第三方</a></li>
+      <li><a href="#rights">七、你的权利</a></li>
+      <li><a href="#children">八、儿童隐私</a></li>
+      <li><a href="#changes">九、政策变更</a></li>
+      <li><a href="#contact">十、联系我们</a></li>
+    </ol>
+  </nav>
+
+  <div class="doc-body">
+    <h2 id="scope">一、适用范围</h2>
+    <p>本政策说明 <strong>RoleBot</strong> 在运行期间记录了什么、用来做什么、保留多久，以及你可以如何处理。我们与其他 Bot 共有的原则见<a href="../../privacy/index.html">隐私政策总览</a>。</p>
+    <p>RoleBot 的源代码是公开的——<a href="https://github.com/Creeper-of-Fire/RoleBot">github.com/Creeper-of-Fire/RoleBot</a>。下文所述的一切，包括存储了什么、保留多久，都可以直接在那份代码里读到。</p>
+
+    <h2 id="collect">二、我们收集的信息</h2>
+
+    <h3>2.1 Discord 账号标识</h3>
+    <p>RoleBot 是一个 Discord 客户端。你使用它的命令或与它的面板交互时，Discord 会把这次操作关联的账号数据一并传过来：你的用户 ID、服务器 ID、你持有的身份组，以及涉及的频道与消息 ID。缺少这些，Bot 就无法识别你、发放身份组或响应命令——它们是后续所有数据的基础。</p>
+
+    <h3>2.2 活动记录</h3>
+    <ul>
+      <li><strong>消息计数。</strong> Bot 记录你发送过消息、是在哪个频道、什么时候发送的。它记录的是计数和 ID——<strong>不存储你消息的正文</strong>，也不读取附件或 embed 的内容。</li>
+      <li><strong>入服日期。</strong> 你加入服务器的日期会被记录，用于让 Bot 识别入服纪念日。</li>
+    </ul>
+
+    <h3>2.3 与你在服务器中的行为相关的记录</h3>
+    <ul>
+      <li><strong>身份组持有情况与同步日志。</strong> 你持有哪些身份组，以及 Bot 自动执行身份组同步的日志。</li>
+      <li><strong>荣誉。</strong> 你获得了哪些荣誉、何时获得。荣誉在设计上就是永久记录：身份组可以摘下再重新发放，荣誉不会。</li>
+      <li><strong>创作大会投稿。</strong> 你提交的标题与正文、所选的赛季与阵营，以及提交时间。</li>
+      <li><strong>生日登记。</strong> 你登记的日期、生日身份组已发放的次数，以及最近一次领取的日期。</li>
+      <li><strong>模型粉丝选择。</strong> 你当前选择的模型与选择时间。改选会覆盖原记录，而不是累积成历史。</li>
+      <li><strong>处罚记录。</strong> 当有处罚措施作用于你时——例如模拟封禁、刷屏黑名单——处罚原因、操作人与到期时间会被记录，以便事后复核与解除。</li>
+    </ul>
+
+    <h3>2.4 我们不收集的信息</h3>
+    <p>我们不收集、也不存储：</p>
+    <ul>
+      <li>你消息的正文，或你发布的任何附件、embed 的内容；</li>
+      <li>你的邮箱、真实姓名、电话号码、IP 地址或位置信息；</li>
+      <li>你的在线状态，以及你所在语音频道的信息；</li>
+      <li>你的 Discord 密码或登录凭证——Bot 只持有自己的 bot token，绝不接触你的账号凭证；</li>
+      <li>你在 Bot 未安装的服务器中发布的任何内容。</li>
+    </ul>
+    <p>这些数据不会用于广告、画像或行为分析，也不会被出售。</p>
+
+    <h2 id="use">三、信息的使用</h2>
+    <p>上述每一条记录，都只为了让它对应的功能在当前服务器里正常工作：</p>
+    <ul>
+      <li><strong>身份组</strong>——知道该给你发什么，并让相互关联的身份组保持同步；</li>
+      <li><strong>荣誉与入服日期</strong>——识别成就、标注纪念日；</li>
+      <li><strong>活动计数</strong>——生成活动统计及其之上的榜单；</li>
+      <li><strong>创作大会投稿</strong>——推进赛季、公示投稿、发放奖励；</li>
+      <li><strong>处罚记录</strong>——执行处罚，并在之后将其解除。</li>
+    </ul>
+    <p>数据不会用于产生它的服务器之外的任何用途。</p>
+
+    <h2 id="store">四、存储与保留</h2>
+    <p>数据保存在维护者自己的服务器上，以文件与数据库形式存放，访问权限限于维护者与该服务器的管理组。我们会定期备份，以便在发生误操作时能够回退。</p>
+    <p>不同类别的保留期不同：</p>
+    <ul>
+      <li><strong>消息计数</strong>默认只保留约 30 天的滚动窗口——这样既能衡量近期活跃，又不必永久留存每个人写过的所有内容。</li>
+      <li><strong>荣誉、创作大会投稿、生日登记与入服日期无限期保留。</strong> 这些正是功能所依赖的长期记录——荣誉是永久的，往届赛季也会保留下来，以便随时回看当时的成果。</li>
+      <li><strong>处罚记录</strong>在处罚生效期间保留，处罚结束后仍然保留，以便复核。</li>
+    </ul>
+
+    <h2 id="public">五、公开可见的内容</h2>
+    <p>Bot 记录的部分内容是<b>有意公开</b>在它所服务的服务器中的：</p>
+    <ul>
+      <li><strong>处罚公示</strong>——模拟封禁与刷屏处理会在频道中公告，其中包含你的用户 ID 与原因。</li>
+      <li><strong>创作大会面板</strong>——投稿会以标题和正文的形式展示在公开面板上。</li>
+    </ul>
+    <p>其余记录不在公开范围内：荣誉墙、你自己的活跃度报告、自助身份组面板与点歌机面板，都只有你自己打开时才可见。</p>
+
+    <h2 id="share">六、共享与第三方</h2>
+    <ul>
+      <li><strong>Discord</strong> 是 Bot 运行所在的平台，数据的处理是它提供该服务的一部分。服务器管理员本来就能看到自己服务器里发生的事。</li>
+      <li><strong>我们不出售你的数据</strong>，也不会把数据交给第三方用于广告或分析。Bot 中没有任何第三方分析或追踪 SDK。</li>
+      <li><strong>一条运维通知通道。</strong> Bot 可以通过腾讯 QQ 开放平台，把技术请求转达到维护者本人的 QQ。仅管理员可以触发，它的存在是为了让管理员的请求能到达维护者，而不是把用户数据转移给任何其他人。</li>
+    </ul>
+
+    <h2 id="rights">七、你的权利</h2>
+    <p>你可以随时通过 Discord 私信联系维护者，询问我们记录了关于你的什么信息、要求更正，或要求删除相关记录。请求由维护者人工处理。</p>
+    <p>提出请求前，有两点值得先知道：</p>
+    <ul>
+      <li>删除荣誉这类记录会同时清空对应的功能数据，且无法恢复。</li>
+      <li>部分记录按设计永久保留，并被多个依赖它的功能共用，因此一次删除可能影响的不只是你想到的那一条记录。</li>
+    </ul>
+
+    <h2 id="children">八、儿童隐私</h2>
+    <p>RoleBot 不面向未满 13 周岁（或所在司法辖区对应最低年龄）的儿童。Discord 平台自身的年龄要求适用于每一位用户。我们不会在明知的情况下收集儿童的个人信息。</p>
+
+    <h2 id="changes">九、政策变更</h2>
+    <p>重大变更会在服务器的公告频道与 Bot 帮助中心中通告，本页顶部的日期即为当前版本。</p>
+
+    <h2 id="contact">十、联系我们</h2>
+    <p>你可以在本 Bot 的 GitHub 仓库提交 Issue 联系维护者：<a href="https://github.com/Creeper-of-Fire/RoleBot/issues">github.com/Creeper-of-Fire/RoleBot/issues</a>。</p>
+    <p>请一并提供便于我们定位记录的信息——你的 Discord 用户 ID、所在服务器，以及涉及的功能（例如荣誉名称、创作大会的赛季）。</p>
+    <p>你也可以通过 Discord 联系维护者——给 Bot 发送私信，或联系服务器管理员代为转达。</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 Creeper-of-Fire</span>
+  <span class="sep">·</span>
+  <span>本页最后更新：<time datetime="2026-11-12">2026-11-12</time></span>
+  <span class="sep">·</span>
+  <a href="../../privacy/index.html">隐私政策总览</a>
+</footer>
+
+</body>
+</html>
